@@ -1,5 +1,5 @@
-"""One Line: The Funniest Excuse for Being Late to Work — revision 1 of five,
-weakest first, champion last; revision 1 of five.
+"""One Line: The Funniest Excuse for Being Late to Work — revision 2 of five,
+weakest first, champion last; revision 2 of five.
 
 Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 /output) and prints it.
@@ -7,7 +7,7 @@ Writes the line to entry.txt under MAKEFUN_OUTPUT_DIR (default
 
 import os
 
-LINE = "Sorry I'm late, I waved a coworker through the revolving door and somehow completed three full rotations with her."
+LINE = "Sorry I'm late, my landlord changed the hallway lock at dawn and charged me $20 to learn the new code."
 
 
 def main():
